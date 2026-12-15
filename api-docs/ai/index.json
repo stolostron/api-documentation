@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:31:55.315443+00:00",
+  "generatedAt": "2026-12-15T00:29:45.771396+00:00",
   "crds": [
     {
       "kind": "SubscriptionStatus",
@@ -420,6 +420,16 @@
       "scope": "Namespaced",
       "description": "AzureASOManagedMachinePoolTemplate is the Schema for the azureasomanagedmachinepooltemplates API.",
       "schemaFile": "AzureASOManagedMachinePoolTemplate.json"
+    },
+    {
+      "kind": "DiagnosticSetting",
+      "apiVersion": "insights.azure.com/v1api20210501preview",
+      "group": "insights.azure.com",
+      "version": "v1api20210501preview",
+      "plural": "diagnosticsettings",
+      "scope": "Namespaced",
+      "description": "Generator information:\n- Generated from: /monitor/resource-manager/Microsoft.Insights/preview/2021-05-01-preview/diagnosticsSettings_API.json\n- ARM URI: /{resourceUri}/providers/Microsoft.Insights/diagnosticSettings/{name}",
+      "schemaFile": "DiagnosticSetting.json"
     },
     {
       "kind": "AzureClusterTemplate",

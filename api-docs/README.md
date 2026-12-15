@@ -389,6 +389,16 @@ AzureASOManagedMachinePoolTemplate is the Schema for the azureasomanagedmachinep
 
 ---
 
+## DiagnosticSetting
+
+Generator information:
+- Generated from: /monitor/resource-manager/Microsoft.Insights/preview/2021-05-01-preview/diagnosticsSettings_API.json
+- ARM URI: /{resourceUri}/providers/Microsoft.Insights/diagnosticSettings/{name}
+
+[View a detailed API Reference for DiagnosticSetting](diagnosticsetting_api.md).
+
+---
+
 ## AzureClusterTemplate
 
 AzureClusterTemplate is the Schema for the azureclustertemplates API.
